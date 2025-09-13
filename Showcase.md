@@ -2,13 +2,13 @@
 
 ## Table of Contents
 
-- [[Overview](https://github.com/estrosec/PRJ000---Python-Logger-Module---PROC---MVP/wiki/_new#overview)](#overview)  
-- [[Features](https://github.com/estrosec/PRJ000---Python-Logger-Module---PROC---MVP/wiki/_new#features)](#features)  
-- [[Showcase](https://github.com/estrosec/PRJ000---Python-Logger-Module---PROC---MVP/wiki/_new#showcase)](#showcase)  
-- [[Usage](https://github.com/estrosec/PRJ000---Python-Logger-Module---PROC---MVP/wiki/_new#usage)](#usage)  
-- [[Tech Stack](https://github.com/estrosec/PRJ000---Python-Logger-Module---PROC---MVP/wiki/_new#tech-stack)](#tech-stack)  
-- [[Roadmap](https://github.com/estrosec/PRJ000---Python-Logger-Module---PROC---MVP/wiki/_new#roadmap)](#roadmap)  
-- [[Resources](https://github.com/estrosec/PRJ000---Python-Logger-Module---PROC---MVP/wiki/_new#resources)](#resources)  
+- [Overview](#overview)  
+- [Features](#features)  
+- [Showcase](#showcase)  
+- [Usage](#usage)  
+- [Tech Stack](#tech-stack)  
+- [Roadmap](#roadmap)  
+- [Resources](#resources)  
 
 ---
 
