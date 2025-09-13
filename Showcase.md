@@ -64,7 +64,7 @@ Key highlights of **ESTROSEC’s Python Logger**:
 
 ### 1. Download the Code
 
-[[Download the latest release](https://github.com/estrosec/PRJ000---Python-Logger-Module---PROC---MVP/releases/tag/Python)](https://github.com/estrosec/PRJ000---Python-Logger-Module---PROC---MVP/releases/tag/Python) to get the `logger.py` module.
+[Download the latest release](https://github.com/estrosec/PRJ000---Python-Logger-Module---PROC---MVP/releases/tag/Python) to get the `logger.py` module.
 
 ### 2. Add to Your Project
 
